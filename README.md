@@ -13,3 +13,4 @@ Perbaiki tampilan Fuzzy Recommendation agar bisa menampilkan hasil dengan weight
 4. Manual Calculation & Data Handling
 Tombol Hitung Manual seharusnya bisa menyimpan hasil ke data (misal, ke snapshot).
 items.json dan history.json saat ini tidak digunakan → integrasikan atau hapus jika tidak perlu.
+asdasdas
